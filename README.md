@@ -34,7 +34,20 @@ A space for exploring code, collecting useful tools and following open-source pr
 ## `03` / Repository radar
 
 <!-- RADAR:START -->
-Repository radar will populate after the first successful workflow run. [Browse all repositories](https://github.com/Tyymo?tab=repositories).
+**Recently updated original repositories**
+
+- [PCMaxxing](https://github.com/Tyymo/PCMaxxing) — Python
+- [tyymo\.github\.io](https://github.com/Tyymo/tyymo.github.io) — JavaScript
+- [fract](https://github.com/Tyymo/fract) — JavaScript
+- [sherlock](https://github.com/Tyymo/sherlock) — Repository
+
+**Recently updated forks** (projects originally created by others)
+
+- [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
+- [android2linux](https://github.com/Tyymo/android2linux) — Fork
+- [Samsung\_KernelSU\_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
+
+[Browse all repositories](https://github.com/Tyymo?tab=repositories).
 <!-- RADAR:END -->
 
 ## `04` / GitHub dashboard
