@@ -1,0 +1,50 @@
+name: Update profile dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update dashboard and repository radar
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update.py
+
+      - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?palette=github&color_snake=#7C3AED
+            profile/snake-dark.svg?palette=github-dark&color_snake=#38BDF8
+
+      - name: Commit updated profile assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md profile/dashboard.svg profile/snake.svg profile/snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh profile dashboard'
+            git push
+          fi
+
+      - name: Report snake generation failure
+        if: steps.snake.outcome == 'failure'
+        run: exit 1
