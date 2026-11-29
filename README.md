@@ -82,6 +82,7 @@
 - [sherlock](https://github.com/Tyymo/sherlock) — Repository
 
 **Recently updated forks** (projects originally created by others)
+
 - [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
 - [android2linux](https://github.com/Tyymo/android2linux) — Fork
 - [Samsung\_KernelSU\_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
