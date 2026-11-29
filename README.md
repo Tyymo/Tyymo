@@ -58,7 +58,7 @@
 **Recently updated original repositories**
 
 - [PCMaxxing](https://github.com/Tyymo/PCMaxxing) — Python
-- [tyymo.github.io](https://github.com/Tyymo/tyymo.github.io) — JavaScript
+- [tyymo\.github\.io](https://github.com/Tyymo/tyymo.github.io) — JavaScript
 - [fract](https://github.com/Tyymo/fract) — JavaScript
 - [sherlock](https://github.com/Tyymo/sherlock) — Repository
 
@@ -66,7 +66,7 @@
 
 - [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
 - [android2linux](https://github.com/Tyymo/android2linux) — Fork
-- [Samsung_KernelSU_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
+- [Samsung\_KernelSU\_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
 
 [Browse all repositories](https://github.com/Tyymo?tab=repositories).
 <!-- RADAR:END -->
