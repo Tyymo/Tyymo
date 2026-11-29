@@ -82,7 +82,6 @@
 - [sherlock](https://github.com/Tyymo/sherlock) — Repository
 
 **Recently updated forks** (projects originally created by others)
-
 - [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
 - [android2linux](https://github.com/Tyymo/android2linux) — Fork
 - [Samsung\_KernelSU\_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
@@ -150,14 +149,11 @@ Repository statistics and language distribution are not measures of proficiency.
 
 <br />
 
-<!-- ==================== NEON SNAKE ==================== -->
-## Neon Contribution Snake
+<!-- ==================== CYBER BIRDS ==================== -->
+## Cyber Birds
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-    <img src="./profile/snake.svg" width="100%" alt="Neon Contribution Snake" />
-  </picture>
+  <img src="./profile/cyber-birds.svg" width="100%" alt="Cyber Birds animated contribution arcade" />
 </div>
 
 <br />
