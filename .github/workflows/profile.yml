@@ -32,15 +32,13 @@ jobs:
           PROFILE_USER: ${{ github.repository_owner }}
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/activity.py
-      - name: Generate Cyber Neon contribution snake
-        id: snake
+      - name: Generate Cyber Birds contribution arcade
+        id: birds
         continue-on-error: true
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#1E293B,#312E81,#6366F1,#A78BFA,#C4B5FD
-            profile/snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#1E293B,#312E81,#6366F1,#A78BFA,#C4B5FD
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/cyber_birds.py
       - name: Generate 3D Contribution Calendar
         id: calendar
         continue-on-error: true
@@ -55,8 +53,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md
           git add profile/dashboard.svg
-          git add profile/snake.svg
-          git add profile/snake-dark.svg
+          if [ -f profile/cyber-birds.svg ]; then git add profile/cyber-birds.svg; fi
           for file in profile/achievements.svg profile/activity-graph.svg; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
@@ -72,5 +69,5 @@ jobs:
             echo 'No profile changes detected.'
           fi
       - name: Report generation failure
-        if: steps.snake.outcome == 'failure' || steps.calendar.outcome == 'failure' || steps.activity.outcome == 'failure'
+        if: steps.birds.outcome == 'failure' || steps.calendar.outcome == 'failure' || steps.activity.outcome == 'failure'
         run: exit 1
