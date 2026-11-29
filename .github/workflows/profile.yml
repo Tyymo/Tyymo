@@ -16,6 +16,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     steps:
       - uses: actions/checkout@v4
 
@@ -25,7 +26,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update.py
 
-      - name: Generate contribution snake
+      - name: Generate Cyber Neon contribution snake
         id: snake
         continue-on-error: true
         uses: Platane/snk/svg-only@v3
@@ -41,7 +42,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md profile/dashboard.svg profile/snake.svg profile/snake-dark.svg
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh profile dashboard'
+            git commit -m 'chore: refresh cyber neon profile'
             git push
           fi
 
