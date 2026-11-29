@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./profile/banner.svg" width="100%" alt="TY YMO — Tyymo | Explore. Automate. Build." />
+  <img src="./profile/banner.svg" width="100%" alt="Tyymo | Explore. Automate. Build." />
 
 </div>
 
@@ -36,30 +36,9 @@
 
 <br />
 
-<!-- ==================== ABOUT ==================== -->
-
-## `01` / About
-
-```text
-> user     : Tyymo
-> focus    : Automation & system utilities
-> approach : Explore. Learn. Build.
-```
-
-<details>
-<summary><b>More about this profile</b></summary>
-
-<br />
-
-A space for exploring code, collecting useful tools and following open-source projects.
-
-</details>
-
-<br />
-
 <!-- ==================== TECHNOLOGIES ==================== -->
 
-## `02` / Technologies explored
+## `01` / Technologies explored
 
 <div align="center">
 
@@ -73,7 +52,7 @@ A space for exploring code, collecting useful tools and following open-source pr
 
 <!-- ==================== REPOSITORIES ==================== -->
 
-## `03` / Repository radar
+## `02` / Repository radar
 
 <!-- RADAR:START -->
 **Recently updated original repositories**
@@ -96,7 +75,7 @@ A space for exploring code, collecting useful tools and following open-source pr
 
 <!-- ==================== DASHBOARD ==================== -->
 
-## `04` / GitHub dashboard
+## `03` / GitHub dashboard
 
 <div align="center">
 
@@ -117,7 +96,7 @@ Updated daily by GitHub Actions. Counts refer to public repositories; received s
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## `05` / Contribution activity
+## `04` / Contribution activity
 
 <div align="center">
 
