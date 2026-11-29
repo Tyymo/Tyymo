@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="130" viewBox="0 0 920 130">
+<title>Technologies explored</title>
+<rect x="1" y="1" width="918" height="128" rx="14" fill="#0F172A" stroke="#35405B"/>
+<g font-family="monospace" font-weight="bold" text-anchor="middle">
+<g transform="translate(20 18)"><rect width="205" height="94" rx="10" fill="#172337" stroke="#365675"/><text x="102" y="44" font-size="26" fill="#60A5FA">Py</text><text x="102" y="72" fill="#E2E8F0" font-size="16">Python</text></g>
+<g transform="translate(245 18)"><rect width="205" height="94" rx="10" fill="#262436" stroke="#64552D"/><text x="102" y="44" font-size="26" fill="#FACC15">JS</text><text x="102" y="72" fill="#E2E8F0" font-size="16">JavaScript</text></g>
+<g transform="translate(470 18)"><rect width="205" height="94" rx="10" fill="#172337" stroke="#365675"/><text x="102" y="44" font-size="26" fill="#38BDF8">&gt;_</text><text x="102" y="72" fill="#E2E8F0" font-size="16">PowerShell</text></g>
+<g transform="translate(695 18)"><rect width="205" height="94" rx="10" fill="#24213B" stroke="#51456E"/><text x="102" y="44" font-size="26" fill="#C4B5FD">git</text><text x="102" y="72" fill="#E2E8F0" font-size="16">GitHub</text></g>
+</g></svg>

@@ -1,16 +1,68 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Tyymo/Tyymo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./profile/banner.svg" width="100%" alt="TY YMO — Tyymo | Explore. Automate. Build." />
 
-Here are some ideas to get you started:
+<a href="https://github.com/Tyymo?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Repositories" /></a>
+<a href="https://github.com/Tyymo?tab=followers"><img src="https://img.shields.io/github/followers/Tyymo?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=7C3AED&amp;labelColor=151C30" alt="Followers" /></a>
+<a href="https://github.com/Tyymo?tab=stars"><img src="https://img.shields.io/badge/STARRED-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="Starred repositories" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## `01` / About
+
+```text
+> user     : Tyymo
+> focus    : Automation & system utilities
+> approach : Explore. Learn. Build.
+```
+
+<details>
+<summary><b>More about this profile</b></summary>
+
+A space for exploring code, collecting useful tools and following open-source projects.
+
+</details>
+
+## `02` / Technologies explored
+
+<div align="center">
+<img src="./profile/tech.svg" width="100%" alt="Python, JavaScript, PowerShell and GitHub" />
+</div>
+
+<sub>Technologies seen in public repositories, including forks; not a proficiency rating.</sub>
+
+## `03` / Repository radar
+
+<!-- RADAR:START -->
+Repository radar will populate after the first successful workflow run. [Browse all repositories](https://github.com/Tyymo?tab=repositories).
+<!-- RADAR:END -->
+
+## `04` / GitHub dashboard
+
+<div align="center">
+<img src="./profile/dashboard.svg" width="100%" alt="Public GitHub repository statistics and language overview" />
+</div>
+
+<details>
+<summary><b>How the dashboard works</b></summary>
+
+Updated daily by GitHub Actions. Counts refer to public repositories; received stars and language distribution exclude forks. Language distribution measures repository primary languages, not lines of code or skill level.
+
+</details>
+
+## `05` / Contribution activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img src="./profile/snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+</picture>
+</div>
+
+<div align="center">
+
+<a href="https://github.com/Tyymo"><img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Connect on GitHub" /></a>
+
+<sub>TY YMO // Always exploring.</sub>
+
+</div>

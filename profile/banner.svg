@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="t d">
+<title id="t">Tyymo — Cyber Neon</title><desc id="d">Animated terminal banner: Explore. Automate. Build.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#21163B"/></linearGradient>
+<linearGradient id="ac"><stop stop-color="#C4B5FD"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#818CF8" stroke-opacity=".12" fill="none"/></pattern>
+</defs>
+<rect x="1" y="1" width="918" height="248" rx="18" fill="url(#bg)" stroke="#414467" stroke-width="2"/>
+<rect x="2" y="2" width="916" height="246" rx="17" fill="url(#grid)"/>
+<path d="M22 3H898" stroke="url(#ac)" stroke-width="3"/>
+<path d="M1 45H919" stroke="#414467"/>
+<g><circle cx="24" cy="23" r="5" fill="#FB7185"/><circle cx="41" cy="23" r="5" fill="#FBBF24"/><circle cx="58" cy="23" r="5" fill="#34D399"/></g>
+<g font-family="monospace" font-size="12" fill="#9CAAC5"><text x="460" y="27" text-anchor="middle">tyymo@github:~</text><text x="890" y="27" text-anchor="end">PROFILE / 01</text></g>
+<g fill="none" stroke="#64748B" stroke-opacity=".65"><path d="M34 77H120L151 108H205 M34 188H120L151 157H205 M886 77H800L769 108H715 M886 188H800L769 157H715"/><circle cx="205" cy="108" r="4"/><circle cx="715" cy="108" r="4"/><circle cx="205" cy="157" r="4"/><circle cx="715" cy="157" r="4"/></g>
+<text x="460" y="77" text-anchor="middle" fill="#94A3B8" font-size="13" font-family="monospace" letter-spacing="4">HELLO, WORLD / I AM</text>
+<text x="460" y="145" text-anchor="middle" fill="url(#ac)" font-size="70" font-weight="bold" font-family="monospace" letter-spacing="5">Tyymo</text>
+<rect x="582" y="95" width="10" height="49" rx="2" fill="#22D3EE"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.5s" repeatCount="indefinite"/></rect>
+<text x="460" y="181" fill="#E2E8F0" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">EXPLORE. AUTOMATE. BUILD.</text>
+<path d="M386 207H534" stroke="#334155" stroke-width="3" stroke-linecap="round"/><path d="M386 207H427" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;107 0;0 0" dur="4s" repeatCount="indefinite"/></path>
+</svg>
