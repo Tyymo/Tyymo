@@ -15,10 +15,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v5
 
       - name: Update dashboard and repository radar
         env:
@@ -36,16 +37,35 @@ jobs:
             profile/snake.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#1E293B,#312E81,#6366F1,#A78BFA,#C4B5FD
             profile/snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#1E293B,#312E81,#6366F1,#A78BFA,#C4B5FD
 
+      - name: Generate 3D Contribution Calendar
+        id: calendar
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
       - name: Commit updated profile assets
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md profile/dashboard.svg profile/snake.svg profile/snake-dark.svg
-          if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh cyber neon profile'
-            git push
+
+          git add README.md
+          git add profile/dashboard.svg
+          git add profile/snake.svg
+          git add profile/snake-dark.svg
+
+          if [ -d profile-3d-contrib ]; then
+            git add profile-3d-contrib/
           fi
 
-      - name: Report snake generation failure
-        if: steps.snake.outcome == 'failure'
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh Cyber Neon Ultimate profile'
+            git push
+          else
+            echo 'No profile changes detected.'
+          fi
+
+      - name: Report generation failure
+        if: steps.snake.outcome == 'failure' || steps.calendar.outcome == 'failure'
         run: exit 1
