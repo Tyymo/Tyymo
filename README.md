@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="./profile/banner.svg" width="100%" alt="TY YMO — Tyymo | Explore. Automate. Build." />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Exploring+the+world+of+code...;Automation+%26+System+Utilities;Always+Learning.+Always+Building." alt="Typing SVG" />
 <a href="https://github.com/Tyymo?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Repositories" /></a>
 <a href="https://github.com/Tyymo?tab=followers"><img src="https://img.shields.io/github/followers/Tyymo?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=7C3AED&amp;labelColor=151C30" alt="Followers" /></a>
 <a href="https://github.com/Tyymo?tab=stars"><img src="https://img.shields.io/badge/STARRED-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="Starred repositories" /></a>
