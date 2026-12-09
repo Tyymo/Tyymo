@@ -45,18 +45,18 @@
 ## Featured Projects
 <p align="center">
   <a href="https://github.com/Tyymo/PCMaxxing">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tyymo&amp;repo=PCMaxxing&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="PCMaxxing" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=Tyymo&amp;repo=PCMaxxing&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="PCMaxxing" />
   </a>
   <a href="https://github.com/Tyymo/tyymo.github.io">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tyymo&amp;repo=tyymo.github.io&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="Tyymo GitHub Pages" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=Tyymo&amp;repo=tyymo.github.io&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="Tyymo GitHub Pages" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/Tyymo/fract">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tyymo&amp;repo=fract&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="fract" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=Tyymo&amp;repo=fract&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="fract" />
   </a>
   <a href="https://github.com/Tyymo/sherlock">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tyymo&amp;repo=sherlock&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="sherlock" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=Tyymo&amp;repo=sherlock&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="sherlock" />
   </a>
 </p>
 <p align="center">
@@ -101,8 +101,8 @@
   <img src="./profile/dashboard.svg" width="100%" alt="GitHub Dashboard" />
 </p>
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tyymo&amp;show_icons=true&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tyymo&amp;layout=compact&amp;langs_count=6&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;border_color=353C60&amp;border_radius=12" alt="Dynamic Language Statistics" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Tyymo&amp;show_icons=true&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;icon_color=A78BFA&amp;border_color=353C60&amp;border_radius=12" alt="GitHub Stats" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tyymo&amp;layout=compact&amp;langs_count=6&amp;bg_color=151C30&amp;title_color=22D3EE&amp;text_color=C4B5FD&amp;border_color=353C60&amp;border_radius=12" alt="Dynamic Language Statistics" />
 </p>
 <details>
 <summary><b>How the dashboard works</b></summary>
