@@ -83,9 +83,9 @@
 
 **Recently updated forks** (projects originally created by others)
 
+- [KernelSU](https://github.com/Tyymo/KernelSU) — Fork
 - [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
 - [android2linux](https://github.com/Tyymo/android2linux) — Fork
-- [Samsung\_KernelSU\_SUSFS](https://github.com/Tyymo/Samsung_KernelSU_SUSFS) — Fork
 
 [Browse all repositories](https://github.com/Tyymo?tab=repositories).
 <!-- RADAR:END -->
