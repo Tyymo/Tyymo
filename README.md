@@ -1,7 +1,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
-  <img src="./profile/banner.svg" width="100%" alt="Tyymo | Explore. Automate. Build." />
+  <img src="./profile/banner.svg" width="100%" alt="SINAWY | Explore. Automate. Build." />
 </div>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Exploring+the+world+of+code...;Automation+%26+System+Utilities;Always+Learning.+Always+Building.;Welcome+to+my+GitHub+Profile." alt="Typing Animation" />
