@@ -1,3 +1,4 @@
+
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
@@ -6,9 +7,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Exploring+the+world+of+code...;Automation+%26+System+Utilities;Always+Learning.+Always+Building.;Welcome+to+my+GitHub+Profile." alt="Typing Animation" />
 </p>
-<p align="center">
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=Tyymo&amp;label=PROFILE+VIEWS&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile Views" />
-</p>
+</div>
 <p align="center">
   <a href="https://github.com/Tyymo?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Repositories" />
