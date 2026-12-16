@@ -22,6 +22,13 @@
     <img src="https://img.shields.io/badge/STARRED-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="Starred repositories" />
   </a>
 </div>
+
+<!-- ==================== VIBE CODING ==================== -->
+<div align="center">
+  <img src="https://img.shields.io/badge/DEVELOPMENT-VIBE%20CODING-7C3AED?style=for-the-badge&amp;labelColor=151C30" alt="Development: Vibe Coding" />
+  <br />
+  <sub><i>Most of my projects are built through Vibe Coding — combining human creativity with AI-powered development.</i></sub>
+</div>
 <br />
 
 <!-- ==================== TECHNOLOGIES ==================== -->
