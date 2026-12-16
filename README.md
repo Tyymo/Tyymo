@@ -1,4 +1,3 @@
-
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
@@ -10,7 +9,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Tyymo&amp;label=PROFILE+VIEWS&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile Views" />
 </div>
-<p align="center">
+<div align="center">
   <a href="https://github.com/Tyymo?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Repositories" />
   </a>
@@ -22,7 +21,7 @@
   <a href="https://github.com/Tyymo?tab=stars">
     <img src="https://img.shields.io/badge/STARRED-151C30?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="Starred repositories" />
   </a>
-</p>
+</div>
 <br />
 
 <!-- ==================== TECHNOLOGIES ==================== -->
@@ -32,9 +31,9 @@
   <img src="./profile/tech.svg" width="100%" alt="Technology Stack" />
 </p>
 
-<p align="center">
+<div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,powershell,git,github&amp;theme=dark" alt="Technology Icons" />
-</p>
+</div>
 
 <p align="center">
   <sub>Technologies explored in public repositories.</sub>
