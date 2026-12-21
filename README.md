@@ -83,10 +83,10 @@
 <!-- RADAR:START -->
 **Recently updated original repositories**
 
+- [PS4-Recovery-Kit](https://github.com/Tyymo/PS4-Recovery-Kit) — Python
 - [PCMaxxing](https://github.com/Tyymo/PCMaxxing) — Python
 - [tyymo\.github\.io](https://github.com/Tyymo/tyymo.github.io) — JavaScript
 - [fract](https://github.com/Tyymo/fract) — JavaScript
-- [sherlock](https://github.com/Tyymo/sherlock) — Repository
 
 **Recently updated forks** (projects originally created by others)
 
