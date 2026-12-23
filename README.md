@@ -90,9 +90,9 @@
 
 **Recently updated forks** (projects originally created by others)
 
+- [DeskDive](https://github.com/Tyymo/DeskDive) — Fork
 - [freefall](https://github.com/Tyymo/freefall) — Fork
 - [KernelSU](https://github.com/Tyymo/KernelSU) — Fork
-- [Apps2Samsung](https://github.com/Tyymo/Apps2Samsung) — Fork
 
 [Browse all repositories](https://github.com/Tyymo?tab=repositories).
 <!-- RADAR:END -->
